@@ -157,7 +157,11 @@ section { padding-block: 6rem 0 }
 .year h3 { font-size: 2.2rem; font-weight: 800; letter-spacing: -.04em; color: var(--peri); display: flex; align-items: baseline; justify-content: space-between }
 .year h3 small { font: 500 .74rem var(--f-mono); color: var(--ink-2); letter-spacing: .06em }
 .chips { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem }
-.chip { display: inline-flex; flex-direction: column; padding: .2rem .9rem .2rem 0; border-right: 1px solid var(--rule); margin-right: .2rem }
+.chip { display: inline-flex; flex-direction: column; padding: .2rem .9rem .2rem 0; border-right: 1px solid var(--rule); margin-right: .2rem; transition: transform .25s }
+.chip b { transition: color .25s }
+.chip:hover { transform: translateY(-2px) }
+.chip:hover b { color: var(--peri) }
+.year.y2025 .chip:hover b { color: var(--amber) }
 .chip b { font-weight: 600; font-size: .9rem }
 .chip span { font: 400 .7rem var(--f-mono); color: var(--ink-2) }
 .year.y2025 h3 { color: var(--amber-ink) }
@@ -191,7 +195,8 @@ section { padding-block: 6rem 0 }
 .figure img { display: block; width: 100%; height: auto }
 .cap { font-size: .84rem; color: var(--ink-2); margin-top: .8rem }
 .steps { display: grid; gap: .6rem; counter-reset: s }
-.step { display: grid; grid-template-columns: 2.4rem 1fr; gap: .4rem; padding: .9rem 0; border-top: 1px solid var(--rule) }
+.step { display: grid; grid-template-columns: 2.4rem 1fr; gap: .4rem; padding: .9rem 0; border-top: 1px solid var(--rule); transition: transform .25s, border-color .25s }
+.step:hover { transform: translateX(5px); border-top-color: var(--peri) }
 .step::before { counter-increment: s; content: counter(s); width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; font: 600 .8rem var(--f-mono); background: var(--peri-soft); color: var(--peri-ink) }
 .step p { color: var(--ink-2); font-size: .9rem; margin-top: .2rem }
 
@@ -221,7 +226,8 @@ section { padding-block: 6rem 0 }
 
 /* insights */
 .ins { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem }
-.card { border-top: 2px solid var(--ink); padding: 1rem 0 0 }
+.card { border-top: 2px solid var(--ink); padding: 1rem 0 0; transition: transform .3s, border-color .3s }
+.card:hover { transform: translateY(-3px); border-top-color: var(--amber) }
 .card .k { font: 500 .74rem var(--f-mono); color: var(--amber-ink); letter-spacing: .1em; text-transform: uppercase }
 .card h3 { margin-top: .7rem; font-size: 1.15rem }
 .card p { margin-top: .5rem; color: var(--ink-2); font-size: .92rem }
