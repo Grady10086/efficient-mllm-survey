@@ -106,14 +106,14 @@ a { color: inherit }
 .affs sup { font-family: var(--f-mono); color: #B4B5F0; margin-right: 3px }
 .notes { margin-top: .5rem; font-size: .8rem; color: var(--night-ink-2) }
 .cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 2rem }
-.btn { display: inline-flex; align-items: center; gap: .55rem; padding: .72rem 1.2rem; border-radius: 12px; font: 500 .92rem var(--f-body);
+.btn { display: inline-flex; align-items: center; gap: .55rem; padding: .72rem 1.2rem; border-radius: 8px; font: 500 .92rem var(--f-body);
   text-decoration: none; cursor: pointer; border: 1px solid rgba(237,237,248,.18); color: var(--night-ink); background: rgba(255,255,255,.04);
   transition: transform .2s, background .2s, border-color .2s }
 .btn:hover { transform: translateY(-2px); background: rgba(255,255,255,.09); border-color: rgba(237,237,248,.35) }
 .btn.main { background: #6667AB; border-color: #6667AB; color: #fff; box-shadow: 0 8px 30px -8px rgba(102,103,171,.8) }
 .btn.main:hover { background: #7778BD }
 .btn svg { width: 16px; height: 16px; flex: none }
-.ico { position: relative; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; color: var(--night-ink); text-decoration: none;
+.ico { position: relative; width: 48px; height: 48px; border-radius: 8px; display: grid; place-items: center; color: var(--night-ink); text-decoration: none;
   background: rgba(255,255,255,.05); border: 1px solid rgba(237,237,248,.18); transition: transform .2s, background .2s, border-color .2s }
 .ico svg { width: 22px; height: 22px }
 .ico:hover { transform: translateY(-3px); background: rgba(255,255,255,.1); border-color: rgba(237,237,248,.4) }
@@ -153,29 +153,27 @@ section { padding-block: 6rem 0 }
 
 /* timeline */
 .years { display: grid; grid-template-columns: 1fr 2.2fr 1.4fr; gap: 1rem; position: relative }
-.year { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 1.3rem; min-width: 0 }
+.year { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 1.3rem; min-width: 0 }
 .year h3 { font-size: 2.2rem; font-weight: 800; letter-spacing: -.04em; color: var(--peri); display: flex; align-items: baseline; justify-content: space-between }
 .year h3 small { font: 500 .74rem var(--f-mono); color: var(--ink-2); letter-spacing: .06em }
 .chips { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem }
-.chip { display: inline-flex; flex-direction: column; padding: .45rem .7rem; border-radius: 10px; background: var(--bg); border: 1px solid var(--rule); transition: transform .25s, border-color .25s, background .25s }
-.chip:hover { transform: translateY(-3px); border-color: var(--peri); background: var(--peri-soft) }
+.chip { display: inline-flex; flex-direction: column; padding: .2rem .9rem .2rem 0; border-right: 1px solid var(--rule); margin-right: .2rem }
 .chip b { font-weight: 600; font-size: .9rem }
 .chip span { font: 400 .7rem var(--f-mono); color: var(--ink-2) }
 .year.y2025 h3 { color: var(--amber-ink) }
-.year.y2025 .chip:hover { border-color: var(--amber); background: color-mix(in srgb, var(--amber) 14%, var(--surface)) }
 .figlink { display: inline-flex; gap: .4rem; margin-top: 1rem; font-size: .85rem; color: var(--ink-2) }
 
 /* taxonomy explorer */
 .tax { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 1.25rem; align-items: start }
 .tabs { display: grid; gap: .35rem }
-.tab { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 2.4rem 1fr; align-items: center; padding: .85rem 1rem; border-radius: 12px; border: 1px solid transparent; transition: background .2s, border-color .2s }
+.tab { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-columns: 2.4rem 1fr; align-items: center; padding: .85rem 1rem; border-radius: 8px; border: 1px solid transparent; transition: background .2s, border-color .2s }
 .tab:hover { background: var(--surface) }
 .tab .n { font: 500 .8rem var(--f-mono); color: var(--ink-2) }
 .tab .t { font: 600 1rem var(--f-display) }
 .tab .t small { display: block; font: 400 .76rem var(--f-body); color: var(--ink-2); margin-top: 2px }
 .tab[aria-selected="true"] { background: var(--surface); border-color: var(--rule); box-shadow: inset 3px 0 0 var(--c) }
 .tab[aria-selected="true"] .n { color: var(--c) }
-.panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 18px; padding: clamp(1.2rem, 3vw, 2rem); min-height: 420px; position: relative; overflow: hidden }
+.panel { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: clamp(1.2rem, 3vw, 2rem); min-height: 420px; position: relative; overflow: hidden }
 .panel::after { content: ""; position: absolute; right: -80px; top: -80px; width: 240px; height: 240px; border-radius: 50%; background: var(--c); opacity: .1; filter: blur(10px); transition: background .4s }
 .panel h3.ttl { font-size: 1.6rem; font-weight: 700; letter-spacing: -.02em }
 .panel .desc { color: var(--ink-2); margin-top: .5rem; max-width: 60ch }
@@ -189,17 +187,16 @@ section { padding-block: 6rem 0 }
 
 /* blueprint */
 .blue { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 2rem; align-items: center }
-.figure { background: #fff; border-radius: 18px; padding: clamp(12px, 2.5vw, 26px); border: 1px solid var(--rule); box-shadow: 0 30px 60px -30px rgba(23,23,43,.25) }
+.figure { background: #fff; border-radius: 10px; padding: clamp(12px, 2.5vw, 26px); border: 1px solid var(--rule); box-shadow: 0 30px 60px -30px rgba(23,23,43,.25) }
 .figure img { display: block; width: 100%; height: auto }
 .cap { font-size: .84rem; color: var(--ink-2); margin-top: .8rem }
 .steps { display: grid; gap: .6rem; counter-reset: s }
-.step { display: grid; grid-template-columns: 2.4rem 1fr; gap: .4rem; padding: 1rem; border-radius: 14px; border: 1px solid var(--rule); background: var(--surface); transition: transform .25s, border-color .25s }
-.step:hover { transform: translateX(6px); border-color: var(--peri) }
+.step { display: grid; grid-template-columns: 2.4rem 1fr; gap: .4rem; padding: .9rem 0; border-top: 1px solid var(--rule) }
 .step::before { counter-increment: s; content: counter(s); width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; font: 600 .8rem var(--f-mono); background: var(--peri-soft); color: var(--peri-ink) }
 .step p { color: var(--ink-2); font-size: .9rem; margin-top: .2rem }
 
 /* benchmark */
-.bench { background: var(--surface); border: 1px solid var(--rule); border-radius: 18px; padding: clamp(1rem, 3vw, 1.8rem) }
+.bench { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: clamp(1rem, 3vw, 1.8rem) }
 .bar-top { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; margin-bottom: 1.2rem }
 .pills { display: flex; flex-wrap: wrap; gap: .35rem }
 .pill { all: unset; cursor: pointer; font: 500 .8rem var(--f-mono); padding: .42rem .75rem; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); transition: all .2s }
@@ -224,8 +221,7 @@ section { padding-block: 6rem 0 }
 
 /* insights */
 .ins { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem }
-.card { background: var(--surface); border: 1px solid var(--rule); border-radius: 16px; padding: 1.4rem; transition: transform .3s, box-shadow .3s }
-.card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -24px rgba(102,103,171,.5) }
+.card { border-top: 2px solid var(--ink); padding: 1rem 0 0 }
 .card .k { font: 500 .74rem var(--f-mono); color: var(--amber-ink); letter-spacing: .1em; text-transform: uppercase }
 .card h3 { margin-top: .7rem; font-size: 1.15rem }
 .card p { margin-top: .5rem; color: var(--ink-2); font-size: .92rem }
@@ -237,7 +233,7 @@ section { padding-block: 6rem 0 }
 .fut p { font-size: .84rem; color: var(--ink-2); margin-top: .35rem }
 
 /* cite */
-.cite { position: relative; background: var(--night); color: var(--night-ink); border-radius: 18px; padding: 1.6rem; overflow-x: auto }
+.cite { position: relative; background: var(--night); color: var(--night-ink); border-radius: 10px; padding: 1.6rem; overflow-x: auto }
 .cite pre { margin: 0; font: 400 .86rem/1.7 var(--f-mono); white-space: pre }
 .cite pre .k { color: #EA952D } .cite pre .f { color: #B4B5F0 }
 .cite .btn { position: absolute; top: 1rem; right: 1rem; padding: .45rem .9rem; font-size: .82rem }
